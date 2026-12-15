@@ -12,7 +12,6 @@
     "packageJson": {
       "dependencies": [
         "npm:@netlify/functions@^2.8.0",
-        "npm:cheerio@1",
         "npm:dotenv@^16.3.1",
         "npm:sql.js@^1.14.0"
       ]
